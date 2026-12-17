@@ -4,7 +4,7 @@ FROM nginx
 
 #make your own work directory
 
-WORKDIR /app
+WORKDIR /web
 
 #copy your index.html to directory of nginx to host this site
 
